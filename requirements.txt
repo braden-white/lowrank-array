@@ -1,0 +1,6 @@
+numpy
+matplotlib
+blosc2
+scikit-learn
+pillow
+jupyter
